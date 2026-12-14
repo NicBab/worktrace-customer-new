@@ -39,7 +39,7 @@ export function PortalDashboard({
           View your work orders, projects, estimates, invoices, and documents.
         </p>
       </div>
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-2 gap-3 xl:grid-cols-3">
         {metrics.map(({ label, icon: Icon, color }) => (
           <div
             key={label}
@@ -52,9 +52,7 @@ export function PortalDashboard({
         ))}
       </div>
       <div className="grid gap-4">
-        {panels
-          .filter((panel) => panel.slug === "documents")
-          .map(({ label, slug, icon: Icon }) => (
+        {panels.map(({ label, slug, icon: Icon }) => (
             <section
               key={slug}
               className="rounded-lg border border-border bg-card"

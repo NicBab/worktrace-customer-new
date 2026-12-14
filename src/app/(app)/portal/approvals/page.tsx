@@ -1,2 +1,2 @@
-import { CustomerModulePending } from "@/features/customer-portal/components/CustomerModulePending";
-export default function Page() { return <CustomerModulePending title="Approvals" />; }
+import { PortalApprovals } from "@/features/customer-portal/components/PortalApprovals";
+export default function Page() { return <PortalApprovals />; }

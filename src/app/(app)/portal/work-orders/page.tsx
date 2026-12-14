@@ -1,2 +1,2 @@
-import { CustomerModulePending } from "@/features/customer-portal/components/CustomerModulePending";
-export default function Page() { return <CustomerModulePending title="Work Orders" />; }
+import { PortalRecords } from "@/features/customer-portal/components/PortalRecords";
+export default function Page() { return <PortalRecords section="work-orders" />; }
