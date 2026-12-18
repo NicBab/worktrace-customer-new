@@ -119,7 +119,7 @@ export function CustomerPortalShell({
         userId: session.user.id,
       }}
     >
-      <div className="min-h-dvh bg-background">
+      <div className="min-h-dvh bg-background lg:flex lg:flex-col">
         <header className="sticky top-0 z-30 border-b border-border bg-background">
           <div className="flex min-h-14 w-full flex-wrap items-center gap-2 px-3 lg:pl-0 lg:pr-4">
             <button
@@ -135,7 +135,7 @@ export function CustomerPortalShell({
                 <Menu className="size-4" />
               )}
             </button>
-            <div className="flex h-14 shrink-0 items-center lg:w-60 lg:border-r lg:border-border lg:pl-3">
+            <div className="flex h-14 shrink-0 items-center lg:w-60 lg:border-r lg:border-sidebar-border lg:bg-sidebar lg:pl-3">
               <Logo />
             </div>
             <div className="flex min-w-0 items-center gap-2 order-last w-full px-0 py-1 md:order-none md:w-auto lg:pl-3">
@@ -323,12 +323,12 @@ export function CustomerPortalShell({
             />
           </div>
         )}
-        <div className="grid w-full gap-5 px-4 py-5 lg:grid-cols-[240px_minmax(0,1fr)] lg:px-6">
+        <div className="grid w-full gap-5 px-4 py-5 lg:flex-1 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-0 lg:p-0">
           <nav
             aria-label="Customer portal"
-            className="hidden lg:sticky lg:top-[4.75rem] lg:block lg:self-start"
+            className="hidden lg:block lg:border-r lg:border-sidebar-border lg:bg-sidebar"
           >
-            <div className="flex gap-1 overflow-x-auto lg:flex-col">
+            <div className="flex gap-1 overflow-x-auto lg:sticky lg:top-14 lg:max-h-[calc(100dvh-3.5rem)] lg:flex-col lg:overflow-y-auto lg:px-2 lg:py-3">
               {navigation.map(({ label, href, icon: Icon }) => (
                 <Link
                   key={href}
@@ -342,7 +342,7 @@ export function CustomerPortalShell({
               ))}
             </div>
           </nav>
-          <main className="min-w-0 wt-animate-in">
+          <main className="min-w-0 wt-animate-in lg:px-8 lg:py-6">
             <CustomerScopeProvider
               key={member.id}
               membership={member}
