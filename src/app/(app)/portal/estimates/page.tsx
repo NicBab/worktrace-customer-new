@@ -1,2 +1,4 @@
-import { PortalRecords } from "@/features/customer-portal/components/PortalRecords";
-export default function Page() { return <PortalRecords section="estimates" />; }
+import { CustomerEstimates } from "@/features/estimates/components/CustomerEstimates";
+export default function Page() {
+  return <CustomerEstimates />;
+}

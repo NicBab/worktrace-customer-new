@@ -1,2 +1,4 @@
-import { PortalApprovals } from "@/features/customer-portal/components/PortalApprovals";
-export default function Page() { return <PortalApprovals />; }
+import { CustomerApprovals } from "@/features/approvals/components/CustomerApprovals";
+export default function Page() {
+  return <CustomerApprovals />;
+}
